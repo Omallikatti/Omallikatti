@@ -1,16 +1,83 @@
-## Hi there 👋
+# Hi, I'm Om Rahul Allikatti 👋
 
-<!--
-**Omallikatti/Omallikatti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electronics & Computer Science Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a final-year engineering student passionate about software development, Python, Java, databases and building practical applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.E. in Electronics and Computer Science Engineering
+- 💻 Interested in Software Development and Backend Development
+- 🌱 Currently improving my Java, Python and SQL skills
+- 🚀 Building projects using Python, APIs and databases
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Python
+- C
+- Java (Basics)
+- JavaScript (Basics)
+
+**Web Development**
+- HTML, CSS
+- Responsive Design
+- REST API Integration
+
+**Backend & Frameworks**
+- FastAPI
+- Flask
+- SQLAlchemy
+
+**Databases**
+- MySQL
+- PostgreSQL
+- SQL
+
+**Other Technologies**
+- Arduino
+- Gemini API
+- OpenAI API
+- Meta Graph API
+
+## 📂 Projects
+
+### 1. AI-Based Digital Marketing Automation Web Application
+- Developing an application to automate digital advertisement creation.
+- AI-powered captions, hashtags and call-to-action generation.
+- Technologies: Python, FastAPI, MySQL, Gemini API, OpenAI API.
+
+### 2. Smart Expense Tracker
+- Responsive expense tracking application.
+- Includes transaction management and balance analytics.
+- [View Live Project](https://omrar.gt.tc)
+
+### 3. Online Bookstore SQL Project
+- Relational database project using PostgreSQL.
+- Practiced joins, aggregate functions, GROUP BY, HAVING and business analysis.
+- [View GitHub Repository](https://github.com/Omallikatti/onlinebookstore)
+
+### 4. AI Chatbot for Healthcare
+- Conversational chatbot built using Python, Flask and NLP.
+
+### 5. Alcohol Detector using Arduino
+- Sensor-based system that detects alcohol levels and triggers a buzzer alert.
+
+## 🏅 Certifications & Experience
+
+- Deloitte Technology Job Simulation – Forage (June 2026)
+- Python Programming – ITINFO Academy (October 2025)
+- SQL Course – Skill Course (December 2026)
+
+## 🎓 Education
+
+**B.E. Electronics and Computer Science Engineering**
+
+Padmabhooshan Vasantraodada Patil Institute of Technology, Budhgaon
+
+## 📫 Connect With Me
+
+- Email: omallikatti@gmail.com
+- GitHub: [@Omallikatti](https://github.com/Omallikatti)
+
+---
+
+⭐ Thanks for visiting my profile!
