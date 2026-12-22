@@ -60,13 +60,12 @@ I'm a final-year engineering student passionate about software development, Pyth
 
 ### 5. Alcohol Detector using Arduino
 - Sensor-based system that detects alcohol levels and triggers a buzzer alert.
+## 🏅 Certifications
 
-## 🏅 Certifications & Experience
+- [Python & AI Certificate – ITINFO Academy](certificates/Om_Allikatti_Python_AI_Certificate.pdf)
+- [SQL Certificate – Skill Course](certificates/Om_Allikatti_SQL_Certificate.pdf)
 
-- Deloitte Technology Job Simulation – Forage (June 2026)
-- Python Programming – ITINFO Academy (October 2025)
-- SQL Course – Skill Course (December 2026)
-
+- Deloitte Technology Job Simulation – Forage
 ## 🎓 Education
 
 **B.E. Electronics and Computer Science Engineering**
