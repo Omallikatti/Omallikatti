@@ -76,6 +76,7 @@ Padmabhooshan Vasantraodada Patil Institute of Technology, Budhgaon
 
 - Email: omallikatti@gmail.com
 - GitHub: [@Omallikatti](https://github.com/Omallikatti)
+- LinkedIn: [Om Rahul Allikatti](https://www.linkedin.com/in/om-allikatti-81a429382/)
 
 ---
 
