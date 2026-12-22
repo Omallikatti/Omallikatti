@@ -1,15 +1,15 @@
-# Hi, I'm Om Rahul Allikatti 👋
+# Hi, I'm Om Rahul Allikatti 
 
 ### Electronics & Computer Science Engineering Student | Aspiring Software Developer
 
 I'm a final-year engineering student passionate about software development, Python, Java, databases and building practical applications.
 
-- 🎓 B.E. in Electronics and Computer Science Engineering
-- 💻 Interested in Software Development and Backend Development
-- 🌱 Currently improving my Java, Python and SQL skills
-- 🚀 Building projects using Python, APIs and databases
+-  B.E. in Electronics and Computer Science Engineering
+-  Interested in Software Development and Backend Development
+-  Currently improving my Java, Python and SQL skills
+-  Building projects using Python, APIs and databases
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 **Programming Languages**
 - Python
@@ -38,7 +38,7 @@ I'm a final-year engineering student passionate about software development, Pyth
 - OpenAI API
 - Meta Graph API
 
-## 📂 Projects
+##  Projects
 
 ### 1. AI-Based Digital Marketing Automation Web Application
 - Developing an application to automate digital advertisement creation.
@@ -60,19 +60,19 @@ I'm a final-year engineering student passionate about software development, Pyth
 
 ### 5. Alcohol Detector using Arduino
 - Sensor-based system that detects alcohol levels and triggers a buzzer alert.
-## 🏅 Certifications
+## Certifications
 
 - [Python & AI Certificate – ITINFO Academy](certificates/Om_Allikatti_Python_AI_Certificate.pdf)
 - [SQL Certificate – Skill Course](certificates/Om_Allikatti_SQL_Certificate.pdf)
 
 - Deloitte Technology Job Simulation – Forage
-## 🎓 Education
+##  Education
 
 **B.E. Electronics and Computer Science Engineering**
 
 Padmabhooshan Vasantraodada Patil Institute of Technology, Budhgaon
 
-## 📫 Connect With Me
+##  Connect With Me
 
 - Email: omallikatti@gmail.com
 - GitHub: [@Omallikatti](https://github.com/Omallikatti)
